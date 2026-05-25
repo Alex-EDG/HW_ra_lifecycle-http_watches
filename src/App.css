@@ -1,0 +1,70 @@
+.watches-list {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.watch-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: fit-content;
+  padding: 1rem;
+}
+
+.watch {
+  position: relative;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 1px solid black;
+}
+
+.watch .point {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background-color: black;
+  top: calc(50% - 2px);
+  left: calc(50% - 2px);
+  border-radius: 50%;
+}
+
+.watch .hour {
+  width: 40px;
+	border-bottom: 3px solid black;
+
+	text-align: end;
+
+	position: absolute;
+	top: 75px;
+	left: 75px;
+	transform-origin: top left;
+}
+
+.watch .minute {
+  width: 65px;
+	border-bottom: 2px solid black;
+
+	text-align: end;
+
+	position: absolute;
+	top: 75px;
+	left: 75px;
+
+	transform-origin: top left;
+}
+
+.watch .second {
+  width: 74px;
+
+	position: absolute;
+	top: 75px;
+	left: 75px;
+
+	border: 1px dashed rgb(219, 14, 14);
+	transform-origin: top left;
+}
+
+form {
+  display: flex;
+}
